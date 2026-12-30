@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Additional secret protection
+.env.*
+!.env.example
+
+# Private trading bot files
+engine/
+config/
+data/
+logs/
+dashboard/
+tests/
+test_*.py
+
+# Local development
+.venv/
+.vscode/
+.idea/
